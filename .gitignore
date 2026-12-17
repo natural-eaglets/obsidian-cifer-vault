@@ -1,0 +1,9 @@
+node_modules/
+dist/
+main.js
+*.zip
+*.tsbuildinfo
+*.log
+.env*
+.DS_Store
+.obsidian/

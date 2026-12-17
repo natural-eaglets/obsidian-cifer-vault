@@ -1,0 +1,34 @@
+{
+  "name": "obsidian-cifer-vault",
+  "version": "0.2.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "npm run check && node esbuild.config.mjs",
+    "lint": "eslint .",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@cifer-security/vault": "https://ai-vault.cifer.network/sdk/vault-0.5.2.tgz"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "esbuild": "0.28.2",
+    "eslint": "9.39.5",
+    "eslint-plugin-obsidianmd": "0.6.0",
+    "happy-dom": "21.0.4",
+    "obsidian": "1.14.4",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0"
+  },
+  "description": "Send selected notes and attachments to a CIFER Vault room, or sync a folder of Markdown notes to that room as you write.",
+  "license": "MIT",
+  "author": "CIFER",
+  "main": "main.js",
+  "overrides": {
+    "@microsoft/eslint-plugin-sdl": {
+      "eslint-plugin-n": "17.24.0"
+    }
+  }
+}

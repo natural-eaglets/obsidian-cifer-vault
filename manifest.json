@@ -1,0 +1,10 @@
+{
+  "id": "cifer-vault",
+  "name": "CIFER Vault",
+  "version": "0.2.1",
+  "minAppVersion": "1.14.4",
+  "description": "Send selected notes and attachments to a CIFER Vault room, or sync a folder of Markdown notes to that room as you write.",
+  "author": "CIFER",
+  "authorUrl": "https://ai-vault.cifer.network/",
+  "isDesktopOnly": true
+}
